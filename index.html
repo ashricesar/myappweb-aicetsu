@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1ff" />
+    <meta name="description" content="aicetsu — personal web app collection" />
+    <title>aicetsu — personal web app collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="assets/pipi-mascot.svg" />
+  </head>
+  <body>
+    <div class="sky-glow sky-glow--one" aria-hidden="true"></div>
+    <div class="sky-glow sky-glow--two" aria-hidden="true"></div>
+    <div class="pixel-sky" aria-hidden="true">
+      <span class="pixel-star star-a">✦</span
+      ><span class="pixel-star star-b">✧</span>
+      <span class="pixel-star star-c">✦</span
+      ><span class="pixel-star star-d">✧</span>
+      <span class="pixel-star star-e">✦</span
+      ><span class="pixel-star star-f">✧</span>
+      <span class="pixel-cloud cloud-a"></span
+      ><span class="pixel-cloud cloud-b"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="aicetsu home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>aicetsu<span class="brand-dot">.</span></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navigation" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#apps">Apps</a>
+        <a class="nav-link nav-link--tiny" href="#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-spark">✧</span> MY LITTLE APPS UNIVERSE
+            <span class="eyebrow-spark">✧</span>
+          </div>
+          <h1>A little world<br />of <span>big things.</span></h1>
+          <p class="hero-description">A personal space for little creations.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#apps"
+              >Explore apps <span aria-hidden="true">↘</span></a
+            >
+            <span class="made-note"
+              ><span class="heart">♡</span> made with a little magic</span
+            >
+          </div>
+          <div class="hero-stats" aria-label="Informasi koleksi app">
+            <div><strong id="app-count">01</strong><span>total apps</span></div>
+            <i></i>
+            <div><strong>∞</strong><span>ways to play</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustrasi maskot awan aicetsu">
+          <div class="orbit orbit--outer"></div>
+          <div class="orbit orbit--inner"></div>
+          <span class="art-star art-star--one">✦</span>
+          <span class="art-star art-star--two">✧</span>
+          <span class="art-star art-star--three">✦</span>
+          <span class="art-star art-star--four">✧</span>
+          <div class="floating-island">
+            <div class="island-castle">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="island-top"></div>
+            <div class="island-rock"></div>
+            <div class="island-cloud cloud-left"></div>
+            <div class="island-cloud cloud-right"></div>
+            <div class="island-flower flower-one">✿</div>
+            <div class="island-flower flower-two">✿</div>
+          </div>
+          <img
+            class="mascot"
+            src="assets/pipi-mascot.svg"
+            alt="Pipi, maskot awan kecil aicetsu"
+          />
+          <div class="mascot-label">
+            <span class="label-dot"></span> say hi to pipi!
+          </div>
+        </div>
+        <a class="scroll-cue" href="#apps" aria-label="Scroll ke koleksi app"
+          ><span></span> SCROLL TO EXPLORE</a
+        >
+      </section>
+
+      <section class="apps-section section-wrap" id="apps">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">
+              <span>✦</span> THE CLOUD COLLECTION
+            </div>
+            <h2>My little <span>app collection.</span></h2>
+            <p>
+              Pick an app, take a break, and discover little tools for everyday
+              things.
+            </p>
+          </div>
+          <div class="collection-counter">
+            <span class="counter-icon">▦</span
+            ><span id="collection-count">01</span><small>APPS</small>
+          </div>
+        </div>
+
+        <div class="app-grid" id="app-grid">
+          <!-- Duplicate .app-card untuk menambahkan app baru. Ganti gambar, judul, deskripsi, dan href. -->
+          <article class="app-card">
+            <a
+              class="app-image-link"
+              href="games/kataku/index.html"
+              aria-label="Buka App 1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="app-image-frame">
+                <img
+                  src="games/kataku/ss-app.png"
+                  alt="Screenshot App 1"
+                  class="app-image"
+                />
+                <span class="app-number">APP 001</span>
+                <span class="image-corner image-corner--tl"></span>
+                <span class="image-corner image-corner--br"></span>
+              </div>
+            </a>
+            <div class="app-card-content">
+              <div class="app-meta">
+                <span class="status-dot"></span> READY TO PLAY
+                <span class="app-type">MINI APP</span>
+              </div>
+              <div class="app-title-row">
+                <h3>KATAKU</h3>
+                <span class="app-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>Five letters, six chances. Can you crack it?</p>
+              <a
+                class="play-link"
+                href="games/kataku/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open this app <span aria-hidden="true">→</span></a
+              >
+            </div>
+          </article>
+          <!-- ==============================. -->
+
+          <div class="coming-card" aria-label="Slot app berikutnya">
+            <div class="coming-spark">✧</div>
+            <div class="coming-icon">＋</div>
+            <h3>More magic<br />is coming</h3>
+            <p>New little worlds<br />will appear here soon.</p>
+            <span class="coming-tag">COMING SOON</span>
+          </div>
+        </div>
+        <div class="library-footnote">
+          <span>✦</span> Made for curious minds and playful hearts.
+        </div>
+      </section>
+
+      <section class="about-strip section-wrap" id="about">
+        <div class="about-cloud" aria-hidden="true">☁</div>
+        <div class="about-copy">
+          <span class="section-kicker">A NOTE FROM THE CREATOR</span>
+          <h2>Small apps,<br /><span>happy little moments.</span></h2>
+          <p>
+            Hi, I'm aicetsu! This is my personal corner for sharing tiny apps
+            I've made. Thanks for stopping by — stay a little, joy a little. ♡
+          </p>
+        </div>
+        <img
+          src="assets/pipi-mascot.svg"
+          alt=""
+          class="about-mascot"
+          aria-hidden="true"
+        />
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home">aicetsu<span>.</span></a>
+      <p>Made with <span>♥</span> i'm serious.</p>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

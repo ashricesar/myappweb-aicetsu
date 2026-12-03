@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id" data-language="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#e8ddfb" />
+    <meta
+      name="description"
+      content="KATAKU — permainan tebak kata in a dreamy cloud kingdom."
+    />
+    <title>KATAKU. — Tebak kata tersembunyi!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sky-decor decor-one" aria-hidden="true">✦</div>
+    <div class="sky-decor decor-two" aria-hidden="true">✧</div>
+    <div class="cloud cloud-left" aria-hidden="true"><i></i><b></b></div>
+    <div class="cloud cloud-right" aria-hidden="true"><i></i><b></b></div>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand-mark" href="index.html" aria-label="KATAKU home"
+          >KATAKU<span>.</span></a
+        >
+        <button
+          class="sound-toggle"
+          id="soundToggle"
+          type="button"
+          aria-label="Matikan suara"
+          title="Toggle sound"
+        >
+          ♪ <span>Suara aktif</span>
+        </button>
+      </header>
+      <section class="game-card" id="top" aria-labelledby="gameTitle">
+        <div class="eyebrow">
+          <span class="eyebrow-star">✦</span> PETUALANGAN KATA KECIL
+          <span class="eyebrow-star">✦</span>
+        </div>
+        <h1 class="game-heading" id="gameTitle">Tebak kata tersembunyi!</h1>
+        <p class="subtitle">
+          Enam kesempatan. Lima huruf. Satu tantangan kecil yang emang bisa?
+        </p>
+        <div class="game-status" id="gameStatus" aria-live="polite">
+          Ada kata baru yang menunggumu ☁
+        </div>
+        <div
+          class="board"
+          id="board"
+          role="grid"
+          aria-label="Enam tebakan, masing-masing lima huruf"
+        ></div>
+        <div class="result-panel" id="resultPanel" hidden aria-live="polite">
+          <div class="result-icon" id="resultIcon">☁</div>
+          <div class="result-title" id="resultTitle">Lovely!</div>
+          <p class="result-copy" id="resultCopy"></p>
+          <a class="play-again" id="backToLanguage" href="index.html"
+            >Pilih bahasa lagi <span>↗</span></a
+          >
+        </div>
+        <div
+          class="keyboard"
+          id="keyboard"
+          aria-label="Keyboard di layar"
+        ></div>
+        <div class="help-line">
+          <span class="help-dot green"></span> Huruf tepat, posisi tepat
+          <span class="help-dot red"></span> Huruf ada, posisi berbeda
+          <span class="help-dot gray"></span> Tidak ada dalam kata
+        </div>
+      </section>
+      <footer class="footer">
+        <a href="index.html" class="back-link">← Pilih bahasa</a>
+        <span
+          >Made with <span class="heart">♥</span> and a little bit of serious by
+          <strong>aicetsu</strong></span
+        ><span class="version">VERSION 1.1</span>
+      </footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="words.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

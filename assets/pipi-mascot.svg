@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" shape-rendering="crispEdges">
+  <!-- tiny cloud spirit Pipi -->
+  <ellipse cx="82" cy="132" rx="48" ry="8" fill="#8D7DB7" opacity=".14"/>
+  <path d="M36 91V78H42V64H54V52H66V46H96V52H108V64H120V76H126V96H120V108H108V120H96V126H60V120H48V108H36V96Z" fill="#554B78"/>
+  <path d="M42 90V78H48V66H60V54H72V52H90V58H102V66H114V78H120V96H114V108H102V114H60V108H48V96H42Z" fill="#FFFFFF"/>
+  <path d="M54 60H66V54H90V60H102V72H114V90H120V96H114V108H102V114H60V108H48V96H42V84H48V72H54Z" fill="#F9F7FF"/>
+  <path d="M48 84H54V72H66V66H96V72H108V84H114V96H108V108H96V114H60V108H48V96H42V90H48Z" fill="#E8DDFB"/>
+  <path d="M48 90H54V78H66V72H96V78H108V90H114V96H108V108H96V114H60V108H48V96H42V90Z" fill="#F8F5FF"/>
+  <!-- pastel side shade -->
+  <path d="M108 84H114V96H108V108H96V114H84V108H96V102H102V90H108Z" fill="#C9B8F5"/>
+  <!-- cheeks -->
+  <rect x="48" y="91" width="12" height="6" fill="#F5BFD9"/>
+  <rect x="100" y="91" width="12" height="6" fill="#F5BFD9"/>
+  <!-- eyes -->
+  <rect x="66" y="84" width="6" height="12" fill="#554B78"/>
+  <rect x="90" y="84" width="6" height="12" fill="#554B78"/>
+  <rect x="72" y="102" width="6" height="6" fill="#9A7EBF"/>
+  <rect x="84" y="102" width="6" height="6" fill="#9A7EBF"/>
+  <!-- tiny star antenna -->
+  <path d="M78 37H84V25H90V19H96V25H102V31H96V37H90V43H84V37Z" fill="#554B78"/>
+  <path d="M84 31H90V25H96V31H102V37H96V43H90V37H84Z" fill="#F5BFD9"/>
+  <rect x="90" y="25" width="6" height="6" fill="#FFF8FF"/>
+  <!-- little sparkle -->
+  <path d="M126 57H132V45H138V57H144V63H138V75H132V63H126Z" fill="#AFCDFB"/>
+  <path d="M23 111H29V99H35V111H41V117H35V129H29V117H23Z" fill="#F5BFD9"/>
+  <!-- pixel feet -->
+  <path d="M60 120H72V126H66V132H54V126H60Z" fill="#C9B8F5" stroke="#554B78" stroke-width="3"/>
+  <path d="M90 120H102V126H108V132H96V126H90Z" fill="#C9B8F5" stroke="#554B78" stroke-width="3"/>
+</svg>
