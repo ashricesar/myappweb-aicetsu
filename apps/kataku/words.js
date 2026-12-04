@@ -5,6 +5,8 @@
 const WORD_BANK = {
   id: [
     "BUNGA",
+    "BUANG",
+    "PARUH",
     "PANDA",
     "HUTAN",
     "SURGA",
