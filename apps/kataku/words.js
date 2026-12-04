@@ -327,6 +327,8 @@ const WORD_BANK = {
     "BASAH",
     "BAHAN",
     "KERAM",
+    "MOBIL",
+    "MOTOR",
   ],
   en: [
     "APPLE",
