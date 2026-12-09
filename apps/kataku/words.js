@@ -360,6 +360,8 @@ const WORD_BANK = {
     "GEMPA",
     "GEMUK",
     "ANGKA",
+    "BURUK",
+    "INDAH",
   ],
   en: [
     "APPLE",
