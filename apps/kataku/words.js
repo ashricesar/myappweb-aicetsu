@@ -62,6 +62,7 @@ const WORD_BANK = {
     "BOCOR",
     "PANCI",
     "GAJIH",
+    "KUSUT",
     "LUSUH",
     "KUMAL",
     "KOTOR",
