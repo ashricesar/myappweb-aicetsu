@@ -466,3 +466,6 @@ footer span {
     border-right: 2px solid #9db9d8;
   }
 }
+
+/* CudoQ rule checker: conflicts stay visibly red, including selected cells. */
+.cell.error, .cell.error.selected, .cell.error.peer { background: #f8d8dc !important; color: #bd5362 !important; box-shadow: inset 0 0 0 1px #e7aab2; }
