@@ -468,4 +468,24 @@ footer span {
 }
 
 /* CudoQ rule checker: conflicts stay visibly red, including selected cells. */
-.cell.error, .cell.error.selected, .cell.error.peer { background: #f8d8dc !important; color: #bd5362 !important; box-shadow: inset 0 0 0 1px #e7aab2; }
+.cell.error,
+.cell.error.selected,
+.cell.error.peer {
+  background: #f8d8dc !important;
+  color: #bd5362 !important;
+  box-shadow: inset 0 0 0 1px #e7aab2;
+}
+
+/* Original numbers */
+.cell.given:not(.selected):not(.error) {
+  background: #dceafa;
+  color: #365b83;
+  font-weight: 700;
+}
+
+/* Player input numbers */
+.cell.user-filled:not(.selected):not(.error) {
+  background: #f5faff;
+  color: #75a4d0;
+  font-weight: 500;
+}

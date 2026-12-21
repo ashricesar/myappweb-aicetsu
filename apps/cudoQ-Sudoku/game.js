@@ -179,6 +179,9 @@ function render() {
       b = document.createElement("button");
     b.className = "cell";
     if (puzzle[i]) b.classList.add("given");
+    if (values[i] && !puzzle[i]) {
+      b.classList.add("user-filled");
+    }
     if (conflicts.has(i)) b.classList.add("error");
     if (i === selected) b.classList.add("selected");
     if (selected >= 0) {
