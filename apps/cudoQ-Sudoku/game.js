@@ -44,7 +44,7 @@ function makePuzzle(n) {
 }
 const words = {
   id: {
-    eyebrow: "INI ADALAH SUDOQU VERSI",
+    eyebrow: "INI ADALAH SUDOKU VERSI",
     headline: "Cudo<em>Q</em>",
     tag: "waktu hanya membantu mengetahui berapa lama kamu menikmati permainan ini.",
     level: "UKURAN PUZZLE",
@@ -57,7 +57,7 @@ const words = {
       "Isi setiap baris, kolom, dan kotak dengan angka yang tepat. Kamu pasti bisa!",
     rule: "Angka tidak boleh berulang dalam satu baris, kolom, atau kotak.",
     progress: "PROGRESMU",
-    message: "Pilih kotak kosong untuk mulai ♡",
+    message: "Pilih kotak kosong untuk mulai",
     modal: "Cara bermain Sudoku",
     got: "Mengerti!",
     win: "Hebat! Puzzle berhasil diselesaikan ✨",
@@ -66,7 +66,7 @@ const words = {
     invalid: "Ada aturan Sudoku yang dilanggar. Periksa kotak berwarna merah.",
     conflicts: "{count} konflik terdeteksi. Periksa angka berwarna merah.",
     clear: "Tidak ada aturan yang dilanggar. Lanjutkan! ♡",
-    reset: "Puzzle diulang. Semangat!",
+    reset: "RESET PUZZLE!",
   },
   en: {
     eyebrow: "STILL SUDOKU, BUT",
@@ -82,7 +82,7 @@ const words = {
       "Fill each row, column, and box with the right numbers. You got this!",
     rule: "Numbers cannot repeat in the same row, column, or box.",
     progress: "YOUR PROGRESS",
-    message: "Choose an empty cell to begin ♡",
+    message: "Choose an empty cell to begin",
     modal: "How to play Sudoku",
     got: "Got it!",
     win: "Lovely! Puzzle completed ✨",
@@ -91,7 +91,7 @@ const words = {
     invalid: "A Sudoku rule has been broken. Check the red cells.",
     conflicts: "{count} conflicts found. Check the red numbers.",
     clear: "No rules broken. Keep going! ♡",
-    reset: "Puzzle reset. You got this!",
+    reset: "RESET PUZZLE!",
   },
 };
 function t(k) {
