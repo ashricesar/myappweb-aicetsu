@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#eaf3ff" />
+    <title>CudoQ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div class="logo">✦</div>
+        <div><b>CudoQ</b></div>
+        <div class="header-right">
+          <button id="langBtn" class="soft-btn">EN</button
+          ><button id="helpBtn" class="help">?</button>
+        </div>
+      </header>
+      <section class="hero">
+        <span class="eyebrow" id="eyebrow">A CALM CHALLENGE</span>
+        <h1 id="headline">Find your <em>flow.</em></h1>
+        <p id="tagline">Pelan-pelan saja. Satu angka dalam satu waktu.</p>
+      </section>
+      <section class="game">
+        <div class="panel">
+          <div class="game-top">
+            <div>
+              <label id="levelLabel">PUZZLE SIZE</label>
+              <div class="levels">
+                <button data-size="4">4 × 4</button
+                ><button class="selected" data-size="9">9 × 9</button>
+              </div>
+            </div>
+            <div class="timer">
+              <span>◷</span>
+              <div>
+                <label id="timeLabel">TIME</label><b id="time">00:00</b>
+              </div>
+            </div>
+          </div>
+          <div class="board-wrap">
+            <div id="board" class="board size9"></div>
+          </div>
+          <div class="number-pad" id="numberPad"></div>
+          <div class="actions">
+            <button id="hintBtn" class="hint-btn">
+              ✧ <span id="hintText">Hint</span> <b id="hintCount">3</b></button
+            ><button id="eraseBtn" class="action-btn">
+              ⌫ <span id="eraseText">Erase</span></button
+            ><button id="resetBtn" class="action-btn">
+              ↻ <span id="resetText">Reset</span>
+            </button>
+          </div>
+          <div class="message" id="message" aria-live="polite">
+            Choose an empty cell to begin ♡
+          </div>
+        </div>
+        <aside class="sidecard">
+          <div class="side-icon">🫧</div>
+          <h2 id="sideTitle">A quiet little win.</h2>
+          <p id="sideText">
+            Isi setiap baris, kolom, dan kotak dengan angka yang tepat. Kamu
+            pasti bisa!
+          </p>
+          <div class="rule">
+            <span>✦</span>
+            <p id="ruleText">
+              Angka tidak boleh berulang dalam satu baris, kolom, atau kotak.
+            </p>
+          </div>
+          <div class="best">
+            <span id="bestLabel">YOUR PROGRESS</span><b id="progress">0 / 0</b>
+            <div class="progress"><i id="progressBar"></i></div>
+          </div>
+        </aside>
+      </section>
+      <footer>hi, it's aicetsue! <span>♡</span></footer>
+    </main>
+    <div class="overlay" id="modal">
+      <div class="modal">
+        <button class="close" id="closeModal">×</button>
+        <div class="modal-icon">❔</div>
+        <h2 id="modalTitle">How to play Sudoku</h2>
+        <div class="lang-tabs">
+          <button class="active" data-lang="id">Bahasa Indonesia</button
+          ><button data-lang="en">English</button>
+        </div>
+        <div id="instructions"></div>
+        <button class="got-it" id="gotIt">Mengerti!</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>

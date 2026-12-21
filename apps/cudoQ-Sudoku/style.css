@@ -1,0 +1,468 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eff6ff, #e8f1fc 55%, #f4f7ff);
+  color: #405a78;
+  font-family: "DM Sans", sans-serif;
+}
+.shell {
+  max-width: 940px;
+  margin: auto;
+  padding: 25px 28px 12px;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.logo {
+  width: 37px;
+  height: 37px;
+  border-radius: 12px;
+  background: #c9def8;
+  color: #527ba9;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+.brand b {
+  display: block;
+  font:
+    600 18px "Playfair Display",
+    serif;
+  color: #45688e;
+}
+.brand small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  color: #91a7bf;
+}
+.header-right {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+.soft-btn,
+.help {
+  border: 1px solid #d7e5f5;
+  background: #f9fcff;
+  color: #6284a9;
+  border-radius: 10px;
+  height: 34px;
+  min-width: 38px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.help {
+  font-size: 17px;
+}
+.hero {
+  text-align: center;
+  padding: 34px 0 25px;
+}
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #8ca8c7;
+}
+.hero h1 {
+  font:
+    500 40px "Playfair Display",
+    serif;
+  margin: 7px 0;
+  color: #496b91;
+}
+.hero h1 em {
+  color: #83a9d2;
+}
+.hero p {
+  font-size: 12px;
+  color: #91a6bd;
+  margin: 8px 0;
+}
+.game {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(220px, 0.8fr);
+  gap: 17px;
+  align-items: stretch;
+}
+.panel,
+.sidecard {
+  background: #fbfdff;
+  border: 1px solid #dce8f6;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px #6f8fb314;
+}
+.panel {
+  padding: 18px;
+}
+.game-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.game-top label,
+.best > span {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: #91a8c1;
+}
+.levels {
+  display: flex;
+  gap: 5px;
+  margin-top: 6px;
+}
+.levels button {
+  border: 1px solid #dce8f5;
+  background: #f3f8ff;
+  color: #7894b2;
+  border-radius: 7px;
+  padding: 6px 10px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.levels button.selected {
+  background: #dceafa;
+  border-color: #b8d1ee;
+  color: #4e759e;
+  font-weight: 700;
+}
+.timer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #82a3c6;
+}
+.timer > span {
+  font-size: 23px;
+}
+.timer b {
+  display: block;
+  font-size: 16px;
+  color: #55789e;
+  letter-spacing: 1px;
+}
+.board-wrap {
+  display: flex;
+  justify-content: center;
+}
+.board {
+  display: grid;
+  width: min(100%, 410px);
+  aspect-ratio: 1;
+  grid-template-columns: repeat(var(--n), 1fr);
+  grid-template-rows: repeat(var(--n), 1fr);
+  border: 2px solid #8eafd2;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #fff;
+}
+.cell {
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  border-right: 1px solid #d5e3f2;
+  border-bottom: 1px solid #d5e3f2;
+  background: #f9fcff;
+  color: #52799f;
+  font: 600 clamp(13px, 2.7vw, 21px) "DM Sans";
+  cursor: pointer;
+  position: relative;
+}
+.cell:nth-child(even) {
+  background: #f4f9ff;
+}
+.cell.given {
+  background: #eaf3fd;
+  color: #42658a;
+}
+.cell.selected {
+  background: #cfe3fa !important;
+  box-shadow: inset 0 0 0 2px #91b7df;
+}
+.cell.peer {
+  background: #edf5fd;
+}
+.cell.same {
+  background: #dceafa;
+}
+.cell.error {
+  color: #d47c88;
+  background: #fff0f2;
+}
+.cell.hinted {
+  color: #6b9c88;
+}
+.cell:nth-child(3n) {
+  border-right: 2px solid #9db9d8;
+}
+.cell.lastcol {
+  border-right: 0;
+}
+.cell.boxbottom {
+  border-bottom: 2px solid #9db9d8;
+}
+.cell.lastrow {
+  border-bottom: 0;
+}
+.board.size4 .cell:nth-child(2n) {
+  border-right: 2px solid #9db9d8;
+}
+.board.size4 .cell:nth-child(2n).lastcol {
+  border-right: 0;
+}
+.number-pad {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 15px auto 12px;
+}
+.number-pad button {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #d8e6f5;
+  border-radius: 9px;
+  background: #f0f6fd;
+  color: #6286ad;
+  font-weight: 700;
+  cursor: pointer;
+}
+.number-pad button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.actions button {
+  border: 1px solid #d7e5f4;
+  border-radius: 9px;
+  padding: 9px 13px;
+  background: #f5f9ff;
+  color: #6686a8;
+  font: 600 10px "DM Sans";
+  cursor: pointer;
+}
+.actions .hint-btn {
+  background: #e3effd;
+  border-color: #c7dcf3;
+  color: #527ba5;
+}
+.hint-btn b {
+  background: #fff;
+  border-radius: 20px;
+  padding: 2px 6px;
+  margin-left: 3px;
+}
+.message {
+  text-align: center;
+  color: #9aadc2;
+  font-size: 10px;
+  margin: 13px 0 0;
+  min-height: 14px;
+}
+.sidecard {
+  padding: 23px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.side-icon {
+  font-size: 29px;
+  margin-bottom: 16px;
+}
+.sidecard h2 {
+  font:
+    500 21px "Playfair Display",
+    serif;
+  color: #54779b;
+  margin: 0 0 8px;
+}
+.sidecard > p {
+  font-size: 11px;
+  line-height: 1.8;
+  color: #91a6bd;
+  margin: 0;
+}
+.rule {
+  display: flex;
+  gap: 9px;
+  background: #f0f6fd;
+  border-radius: 11px;
+  padding: 12px;
+  margin-top: 22px;
+}
+.rule span {
+  color: #83a9d2;
+}
+.rule p {
+  font-size: 10px;
+  line-height: 1.6;
+  margin: 0;
+  color: #718da9;
+}
+.best {
+  margin-top: auto;
+  padding-top: 28px;
+}
+.best b {
+  float: right;
+  font-size: 11px;
+  color: #6487ac;
+}
+.progress {
+  height: 5px;
+  background: #e9f0f8;
+  border-radius: 8px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+.progress i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #8fb3d9;
+  transition: width 0.25s;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #9aadc2;
+  font:
+    italic 11px "Playfair Display",
+    serif;
+}
+footer span {
+  color: #8eb0d4;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #3c587866;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 5;
+}
+.overlay.show {
+  display: flex;
+}
+.modal {
+  position: relative;
+  width: min(100%, 450px);
+  background: #fbfdff;
+  border: 1px solid #d8e6f5;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 20px 60px #29486633;
+}
+.close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  border: 0;
+  background: none;
+  color: #8da5bd;
+  font-size: 24px;
+  cursor: pointer;
+}
+.modal-icon {
+  text-align: center;
+  font-size: 25px;
+}
+.modal h2 {
+  text-align: center;
+  font:
+    500 23px "Playfair Display",
+    serif;
+  color: #54779b;
+  margin: 8px 0 16px;
+}
+.lang-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+.lang-tabs button {
+  border: 1px solid #dce8f5;
+  background: #f4f8fd;
+  color: #7894b2;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.lang-tabs button.active {
+  background: #dceafa;
+  color: #4e759e;
+}
+#instructions {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #718ba5;
+}
+#instructions ul {
+  padding-left: 20px;
+}
+.got-it {
+  display: block;
+  margin: 18px auto 0;
+  border: 0;
+  background: #8fb3d9;
+  color: white;
+  border-radius: 9px;
+  padding: 10px 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+@media (max-width: 680px) {
+  .shell {
+    padding: 18px 13px;
+  }
+  .hero {
+    padding: 27px 0 20px;
+  }
+  .hero h1 {
+    font-size: 35px;
+  }
+  .game {
+    grid-template-columns: 1fr;
+  }
+  .sidecard {
+    padding: 17px;
+  }
+  .side-icon {
+    margin-bottom: 7px;
+  }
+  .rule {
+    margin-top: 12px;
+  }
+  .best {
+    padding-top: 18px;
+  }
+  .panel {
+    padding: 13px;
+  }
+  .board {
+    width: min(100%, 410px);
+  }
+  .cell:nth-child(3n) {
+    border-right-width: 1px;
+  }
+  .board.size9 .cell:nth-child(3n) {
+    border-right: 2px solid #9db9d8;
+  }
+}
