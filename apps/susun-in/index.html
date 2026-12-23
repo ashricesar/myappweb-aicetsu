@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFE7BD" />
+    <title>susun.in — Susun hurufnya, temukan katanya!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="susun.in beranda">
+          <span class="brand-mark" aria-hidden="true">✿</span>
+          <span>susun<span class="brand-dot">.</span>in</span>
+        </a>
+        <div class="language-switch" role="group" aria-label="Pilih bahasa">
+          <button
+            class="lang-button active"
+            id="lang-id"
+            type="button"
+            aria-pressed="true"
+          >
+            ID
+          </button>
+          <button
+            class="lang-button"
+            id="lang-en"
+            type="button"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
+      </header>
+
+      <main class="game-card">
+        <div class="intro">
+          <div class="eyebrow">
+            <span class="eyebrow-leaf">✦</span> A LITTLE WORD PLAY
+          </div>
+          <h1 id="heading">Susun kata!</h1>
+          <p id="subheading">
+            Pilih huruf-hurufnya dan temukan kata yang tersembunyi.
+          </p>
+        </div>
+
+        <section class="game-meta" aria-label="Informasi permainan">
+          <div class="timer-panel">
+            <span class="meta-label" id="timer-label">WAKTU</span>
+            <span class="timer-value" id="timer">00:00</span>
+          </div>
+          <div class="meta-note">
+            <span class="sun-icon" aria-hidden="true">☼</span>
+            <span id="meta-copy">Santai saja, nikmati permainannya.</span>
+          </div>
+        </section>
+
+        <section class="puzzle-section" aria-label="Kotak jawaban">
+          <div class="section-heading">
+            <span id="answer-label">JAWABANMU</span>
+            <span class="letter-count" id="letter-count">0 huruf</span>
+          </div>
+          <div class="answer-viewport">
+            <div class="answer-slots" id="answer-slots"></div>
+          </div>
+          <p class="helper-text" id="helper-text">
+            Pilih huruf di bawah. Ketuk kotak terisi untuk mengembalikan huruf.
+          </p>
+        </section>
+
+        <section class="letters-section" aria-label="Pilihan huruf">
+          <div class="section-heading">
+            <span id="letters-label">PILIH HURUF</span>
+            <span class="shuffle-hint" id="shuffle-hint"
+              >Urutannya sudah diacak</span
+            >
+          </div>
+          <div class="letter-bank" id="letter-bank"></div>
+        </section>
+
+        <div class="feedback" id="feedback" role="status" aria-live="polite">
+          <span class="feedback-icon" id="feedback-icon">🌱</span>
+          <span id="feedback-text">Siap bermain? Yuk, susun kata!</span>
+        </div>
+
+        <div class="action-row">
+          <button class="reset-button" id="reset-button" type="button">
+            <span aria-hidden="true">↻</span>
+            <span id="reset-label">Reset kata</span>
+          </button>
+          <button class="next-button hidden" id="next-button" type="button">
+            <span id="next-label">Kata berikutnya</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span class="footer-flower" aria-hidden="true">✿</span>
+        <span>made by <strong>aicetsue</strong></span>
+        <span class="footer-flower" aria-hidden="true">✿</span>
+      </footer>
+    </div>
+
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+    <audio
+      id="click-sfx"
+      preload="auto"
+      src="/apps/susun-in/assets/sfx/sfx-90s ding.mp3"
+    ></audio>
+    <audio
+      id="success-sfx"
+      preload="auto"
+      src="/apps/susun-in/assets/sfx/sfx-applause.mp3"
+    ></audio>
+    <script type="module" src="/apps/susun-in/js/app.js"></script>
+  </body>
+</html>
